@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generated_utc": "2026-11-28T09:21:20Z",
- "repo_head": "9481968bd43eb475f41769f98d23efc4d5961954",
+ "generated_utc": "2026-11-29T09:16:42Z",
+ "repo_head": "ccb67dba36000dacdfe7e84a6d185c920e1468ba",
  "bots": [
   {
    "id": "B1-TREND",
@@ -350,6 +350,13 @@
      "held": 0,
      "lag_s": 32554,
      "emitted_utc": "2026-11-28T09:02:34Z"
+    },
+    {
+     "date": "2026-11-28",
+     "signals": 0,
+     "held": 0,
+     "lag_s": 31487,
+     "emitted_utc": "2026-11-29T08:44:47Z"
     }
    ],
    "settles": [
@@ -445,6 +452,11 @@
     },
     {
      "date": "2026-11-28",
+     "net_bps": 0.0,
+     "held": 0
+    },
+    {
+     "date": "2026-11-29",
      "net_bps": 0.0,
      "held": 0
     }
@@ -592,11 +604,11 @@
     }
    ],
    "n_signals": 2,
-   "n_settled_days": 19,
+   "n_settled_days": 20,
    "n_months": 2,
-   "head": "0x8dc62c65be6d22bcbf732104ccd122fa07ab53e47859c9176dceab89f9f9f9c5",
-   "days_live": 58,
-   "last_closed": "2026-11-27"
+   "head": "0x56e49fb6babd497498af293831f802b7c72909501bc65501fa43186e12ae4090",
+   "days_live": 59,
+   "last_closed": "2026-11-28"
   },
   "B2-RS": {
    "genesis": "2026-10-04",
@@ -741,6 +753,13 @@
      "held": 11,
      "lag_s": 32554,
      "emitted_utc": "2026-11-28T09:02:34Z"
+    },
+    {
+     "date": "2026-11-28",
+     "signals": 6,
+     "held": 11,
+     "lag_s": 31487,
+     "emitted_utc": "2026-11-29T08:44:47Z"
     }
    ],
    "settles": [
@@ -922,12 +941,12 @@
      "reason": "tidak ada tick sebelum batas 12 jam"
     }
    ],
-   "n_signals": 85,
+   "n_signals": 91,
    "n_settled_days": 7,
    "n_months": 1,
-   "head": "0x4c4ce9c8e0ee41c2af4cbc4eecd6320ff1a01bec53702c4862dff90537a02a3a",
-   "days_live": 55,
-   "last_closed": "2026-11-27"
+   "head": "0x62b4157a897a0d1875860fcd331e6fef0bb69a46ecc13de267f2b5618aa3b607",
+   "days_live": 56,
+   "last_closed": "2026-11-28"
   },
   "B3-CARRY": {
    "genesis": "2026-10-01",
@@ -1093,6 +1112,13 @@
      "held": 0,
      "lag_s": 32554,
      "emitted_utc": "2026-11-28T09:02:34Z"
+    },
+    {
+     "date": "2026-11-28",
+     "signals": 0,
+     "held": 0,
+     "lag_s": 31487,
+     "emitted_utc": "2026-11-29T08:44:47Z"
     }
    ],
    "settles": [
@@ -1178,6 +1204,11 @@
     },
     {
      "date": "2026-11-28",
+     "net_bps": 0.0,
+     "held": 0
+    },
+    {
+     "date": "2026-11-29",
      "net_bps": 0.0,
      "held": 0
     }
@@ -1325,11 +1356,11 @@
     }
    ],
    "n_signals": 4,
-   "n_settled_days": 17,
+   "n_settled_days": 18,
    "n_months": 2,
-   "head": "0x8e550714a7c623c4dc9094a68167ce1af125b6c7f44c575c672a82f023d79944",
-   "days_live": 58,
-   "last_closed": "2026-11-27"
+   "head": "0xbe12488b57d4fb4f62ee2487daf1af73167248541894d1117237506441f8a6ed",
+   "days_live": 59,
+   "last_closed": "2026-11-28"
   },
   "B4-LISTING-FADE": {
    "genesis": "2026-10-04",
@@ -1495,6 +1526,13 @@
      "held": 3,
      "lag_s": 31234,
      "emitted_utc": "2026-11-28T08:40:34Z"
+    },
+    {
+     "date": "2026-11-28",
+     "signals": 0,
+     "held": 4,
+     "lag_s": 31487,
+     "emitted_utc": "2026-11-29T08:44:47Z"
     }
    ],
    "settles": [],
@@ -1631,9 +1669,9 @@
    "n_signals": 9,
    "n_settled_days": 0,
    "n_months": 0,
-   "head": "0xd73d426cd2b3f1958540c0e027aa12f2e72fd5884f578400c9f234accfe4625f",
-   "days_live": 55,
-   "last_closed": "2026-11-27"
+   "head": "0xb10491d9913a4a37c732e108b137a3a34d734383379d827c91dfdd44955f6eb1",
+   "days_live": 56,
+   "last_closed": "2026-11-28"
   },
   "B5-CORE-RWA": {
    "genesis": "2026-10-04",
@@ -1897,6 +1935,13 @@
      "held": 2,
      "lag_s": 31234,
      "emitted_utc": "2026-11-28T08:40:34Z"
+    },
+    {
+     "date": "2026-11-28",
+     "signals": 0,
+     "held": 2,
+     "lag_s": 31487,
+     "emitted_utc": "2026-11-29T08:44:47Z"
     }
    ],
    "settles": [
@@ -2059,6 +2104,11 @@
      "date": "2026-11-27",
      "net_bps": 122.5,
      "held": 2
+    },
+    {
+     "date": "2026-11-28",
+     "net_bps": -37.37,
+     "held": 2
     }
    ],
    "gaps": [
@@ -2136,11 +2186,11 @@
     }
    ],
    "n_signals": 2,
-   "n_settled_days": 32,
+   "n_settled_days": 33,
    "n_months": 2,
-   "head": "0xecb04b5c511f16500a6ba5e9a3cab9003a0102857f1827bef9e29bc184524dde",
-   "days_live": 55,
-   "last_closed": "2026-11-27"
+   "head": "0xb820153c467f8b6cb5f5346a1f48e6dd37184e04a1f9a3b04a87709c3c3fc4a3",
+   "days_live": 56,
+   "last_closed": "2026-11-28"
   },
   "B6-BOUNCE": {
    "genesis": "2026-10-04",
@@ -2285,6 +2335,13 @@
      "held": 6,
      "lag_s": 32554,
      "emitted_utc": "2026-11-28T09:02:34Z"
+    },
+    {
+     "date": "2026-11-28",
+     "signals": 0,
+     "held": 6,
+     "lag_s": 31487,
+     "emitted_utc": "2026-11-29T08:44:47Z"
     }
    ],
    "settles": [
@@ -2469,9 +2526,9 @@
    "n_signals": 34,
    "n_settled_days": 7,
    "n_months": 1,
-   "head": "0x191ad4ee3a789c6a065f2f1529311a648437405f8b840d3a4ab44e8c1ef9f2d1",
-   "days_live": 55,
-   "last_closed": "2026-11-27"
+   "head": "0x484d595b92c2a5fa2ae3fb258ca78495a16c4097c3eab43d6a39282bfa5a66a9",
+   "days_live": 56,
+   "last_closed": "2026-11-28"
   }
  },
  "book": {
@@ -2591,17 +2648,17 @@
   "bots": {
    "B1-TREND": {
     "signals": 2,
-    "days": 19,
+    "days": 20,
     "months": 2
    },
    "B2-RS": {
-    "signals": 85,
+    "signals": 91,
     "days": 7,
     "months": 1
    },
    "B3-CARRY": {
     "signals": 4,
-    "days": 17,
+    "days": 18,
     "months": 2
    },
    "B4-LISTING-FADE": {
@@ -2611,7 +2668,7 @@
    },
    "B5-CORE-RWA": {
     "signals": 2,
-    "days": 32,
+    "days": 33,
     "months": 2
    },
    "B6-BOUNCE": {
@@ -2625,17 +2682,17 @@
  "confidence": {
   "B1-TREND": {
    "bot": "B1-TREND",
-   "confidence_pct": 44,
+   "confidence_pct": 45,
    "label": "awal - belum bermakna",
    "dasar": "1 - p bootstrap blok F-D16 (H0: rerata net harian maju <= 0); bukan peluang sinyal hari ini benar",
    "status": "INTI",
    "gerbang_v1": "TOLAK",
    "fd16": "BELUM CUKUP DATA",
    "rekam": {
-    "mean_bps": -1.880373065383921,
-    "ci_lo_bps": -70.64525174493534,
-    "ci_hi_bps": 57.518121251397936,
-    "p": 0.5627437256274372
+    "mean_bps": -1.786354412114725,
+    "ci_lo_bps": -63.571696563545245,
+    "ci_hi_bps": 53.04524048035994,
+    "p": 0.5475452454754525
    },
    "kematangan": {
     "sinyal": [
@@ -2643,7 +2700,7 @@
      20
     ],
     "hari": [
-     19,
+     20,
      20
     ],
     "bulan": [
@@ -2654,8 +2711,8 @@
    "alasan": [
     "status INTI: bot identitas pilihan builder - peran di buku, bukan bukti bot terbaik",
     "gerbang v1 (backtest terkunci, `engine/book.py::GATE_V1`): TOLAK",
-    "rekam jejak maju: 19 hari settle, rerata net -1.88 bps/hari, CI 95 % [-70.65, +57.52] bps",
-    "F-D16 (syarat uang nyata / jual): BELUM CUKUP DATA - S1 sinyal maju 2 < 20; hari settle 19 < 20; S2 rerata -1.88 bps/hari <= 0"
+    "rekam jejak maju: 20 hari settle, rerata net -1.79 bps/hari, CI 95 % [-63.57, +53.05] bps",
+    "F-D16 (syarat uang nyata / jual): BELUM CUKUP DATA - S1 sinyal maju 2 < 20; S2 rerata -1.79 bps/hari <= 0; S3 batas bawah CI -63.57 bps <= 0"
    ]
   },
   "B2-RS": {
@@ -2670,11 +2727,11 @@
     "mean_bps": 79.47900038949608,
     "ci_lo_bps": -160.9869529878165,
     "ci_hi_bps": 319.9449537668086,
-    "p": 0.3311668833116688
+    "p": 0.3294670532946705
    },
    "kematangan": {
     "sinyal": [
-     85,
+     91,
      20
     ],
     "hari": [
@@ -2702,10 +2759,10 @@
    "gerbang_v1": "LOLOS_SHADOW",
    "fd16": "BELUM CUKUP DATA",
    "rekam": {
-    "mean_bps": -0.051470588235294115,
-    "ci_lo_bps": -0.15441176470588233,
+    "mean_bps": -0.04861111111111111,
+    "ci_lo_bps": -0.14583333333333334,
     "ci_hi_bps": 0.0,
-    "p": 0.952904709529047
+    "p": 0.9497050294970503
    },
    "kematangan": {
     "sinyal": [
@@ -2713,7 +2770,7 @@
      20
     ],
     "hari": [
-     17,
+     18,
      20
     ],
     "bulan": [
@@ -2724,8 +2781,8 @@
    "alasan": [
     "status SEMENTARA: berjalan untuk transparansi, bisa digantikan bot yang memenuhi kriteria",
     "gerbang v1 (backtest terkunci, `engine/book.py::GATE_V1`): LOLOS_SHADOW",
-    "rekam jejak maju: 17 hari settle, rerata net -0.05 bps/hari, CI 95 % [-0.15, +0.00] bps",
-    "F-D16 (syarat uang nyata / jual): BELUM CUKUP DATA - S1 sinyal maju 4 < 20; hari settle 17 < 20; S2 rerata -0.05 bps/hari <= 0"
+    "rekam jejak maju: 18 hari settle, rerata net -0.05 bps/hari, CI 95 % [-0.15, +0.00] bps",
+    "F-D16 (syarat uang nyata / jual): BELUM CUKUP DATA - S1 sinyal maju 4 < 20; hari settle 18 < 20; S2 rerata -0.05 bps/hari <= 0"
    ]
   },
   "B4-LISTING-FADE": {
@@ -2765,17 +2822,17 @@
   },
   "B5-CORE-RWA": {
    "bot": "B5-CORE-RWA",
-   "confidence_pct": 13,
+   "confidence_pct": 12,
    "label": "awal - belum bermakna",
    "dasar": "1 - p bootstrap blok F-D16 (H0: rerata net harian maju <= 0); bukan peluang sinyal hari ini benar",
    "status": "SEMENTARA",
    "gerbang_v1": "TOLAK",
    "fd16": "BELUM CUKUP DATA",
    "rekam": {
-    "mean_bps": -26.267145472432954,
-    "ci_lo_bps": -74.20641692931844,
-    "ci_hi_bps": 13.38538179916756,
-    "p": 0.8726127387261274
+    "mean_bps": -26.603507996233855,
+    "ci_lo_bps": -73.44149302560609,
+    "ci_hi_bps": 12.267057453623188,
+    "p": 0.8844115588441156
    },
    "kematangan": {
     "sinyal": [
@@ -2783,7 +2840,7 @@
      20
     ],
     "hari": [
-     32,
+     33,
      20
     ],
     "bulan": [
@@ -2794,8 +2851,8 @@
    "alasan": [
     "status SEMENTARA: berjalan untuk transparansi, bisa digantikan bot yang memenuhi kriteria",
     "gerbang v1 (backtest terkunci, `engine/book.py::GATE_V1`): TOLAK",
-    "rekam jejak maju: 32 hari settle, rerata net -26.27 bps/hari, CI 95 % [-74.21, +13.39] bps",
-    "F-D16 (syarat uang nyata / jual): BELUM CUKUP DATA - S1 sinyal maju 2 < 20; S2 rerata -26.27 bps/hari <= 0; S3 batas bawah CI -74.21 bps <= 0"
+    "rekam jejak maju: 33 hari settle, rerata net -26.60 bps/hari, CI 95 % [-73.44, +12.27] bps",
+    "F-D16 (syarat uang nyata / jual): BELUM CUKUP DATA - S1 sinyal maju 2 < 20; S2 rerata -26.60 bps/hari <= 0; S3 batas bawah CI -73.44 bps <= 0"
    ]
   },
   "B6-BOUNCE": {
@@ -2810,7 +2867,7 @@
     "mean_bps": 27.694892701993027,
     "ci_lo_bps": -12.678845176300603,
     "ci_hi_bps": 68.06863058028664,
-    "p": 0.1040895910408959
+    "p": 0.098990100989901
    },
    "kematangan": {
     "sinyal": [
@@ -2842,8 +2899,8 @@
  },
  "chain": {
   "id": 97,
-  "block": 145337921,
-  "block_utc": "2026-11-28T09:21:20Z",
+  "block": 145528817,
+  "block_utc": "2026-11-29T09:16:42Z",
   "signal_anchor": "0x9B78200beFbbBe836585d31bd5b6dB32587064f3",
   "lock_registry": "0xcF6fBF95fc04DEd8d670512CEc0723a2246Fbb0C",
   "decision_anchor": "0xDD162AFB5F5f92d5092f845A93660e3B38259330",
@@ -3030,6 +3087,14 @@
    {
     "bot": "B1-TREND",
     "bar": "2026-11-27",
+    "verdict": "TIDAK DIKOMIT",
+    "n": null,
+    "revealed": null,
+    "lag_s": null
+   },
+   {
+    "bot": "B1-TREND",
+    "bar": "2026-11-28",
     "verdict": "MENUNGGU KOMIT",
     "n": null,
     "revealed": null,
@@ -3190,6 +3255,14 @@
    {
     "bot": "B2-RS",
     "bar": "2026-11-27",
+    "verdict": "TIDAK DIKOMIT",
+    "n": null,
+    "revealed": null,
+    "lag_s": null
+   },
+   {
+    "bot": "B2-RS",
+    "bar": "2026-11-28",
     "verdict": "MENUNGGU KOMIT",
     "n": null,
     "revealed": null,
@@ -3374,6 +3447,14 @@
    {
     "bot": "B3-CARRY",
     "bar": "2026-11-27",
+    "verdict": "TIDAK DIKOMIT",
+    "n": null,
+    "revealed": null,
+    "lag_s": null
+   },
+   {
+    "bot": "B3-CARRY",
+    "bar": "2026-11-28",
     "verdict": "MENUNGGU KOMIT",
     "n": null,
     "revealed": null,
@@ -3558,6 +3639,14 @@
    {
     "bot": "B4-LISTING-FADE",
     "bar": "2026-11-27",
+    "verdict": "TIDAK DIKOMIT",
+    "n": null,
+    "revealed": null,
+    "lag_s": null
+   },
+   {
+    "bot": "B4-LISTING-FADE",
+    "bar": "2026-11-28",
     "verdict": "MENUNGGU KOMIT",
     "n": null,
     "revealed": null,
@@ -3854,6 +3943,14 @@
    {
     "bot": "B5-CORE-RWA",
     "bar": "2026-11-27",
+    "verdict": "TIDAK DIKOMIT",
+    "n": null,
+    "revealed": null,
+    "lag_s": null
+   },
+   {
+    "bot": "B5-CORE-RWA",
+    "bar": "2026-11-28",
     "verdict": "MENUNGGU KOMIT",
     "n": null,
     "revealed": null,
@@ -4014,6 +4111,14 @@
    {
     "bot": "B6-BOUNCE",
     "bar": "2026-11-27",
+    "verdict": "TIDAK DIKOMIT",
+    "n": null,
+    "revealed": null,
+    "lag_s": null
+   },
+   {
+    "bot": "B6-BOUNCE",
+    "bar": "2026-11-28",
     "verdict": "MENUNGGU KOMIT",
     "n": null,
     "revealed": null,
@@ -4025,7 +4130,7 @@
    "BELUM DIUNGKAP": 0,
    "TIDAK DIUNGKAP": 0,
    "MENUNGGU KOMIT": 6,
-   "TIDAK DIKOMIT": 98,
+   "TIDAK DIKOMIT": 104,
    "SEBELUM KUNCI": 2,
    "ALARM": 0,
    "komit_resmi": 40,
