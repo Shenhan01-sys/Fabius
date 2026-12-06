@@ -1,5 +1,5 @@
-# manifest dibuat ulang 2026-12-06T07:20:18Z — dihasilkan oleh universe/write_universe_manifest.py, jangan disunting manual
-# dataset sumber: bsc-universe.jsonl (338 snapshot)
+# manifest dibuat ulang 2026-12-06T17:01:22Z — dihasilkan oleh universe/write_universe_manifest.py, jangan disunting manual
+# dataset sumber: bsc-universe.jsonl (339 snapshot)
 # kolom sha256 = hash kanonik snapshot pada saat pengambilan, bukan hash baris ini
 # kolom gap_since_prev_h = jam sejak snapshot SEBELUMNYA di file; >1,5 berarti rekaman berhenti
 snapshot_utc	schema	universe	lolos	dinilai_penuh	pool_berharga	gap_since_prev_h	gdelt_lines	sha256_snapshot
@@ -341,3 +341,4 @@ snapshot_utc	schema	universe	lolos	dinilai_penuh	pool_berharga	gap_since_prev_h	
 2026-12-05T17:07:02Z	4	140	18	0	40	9.57	0	0xc39aad80b0ffe5f19d1cb7e27a00cfd066ffd925ee93c4d847151561c7f3ee7b
 2026-12-05T23:12:32Z	4	140	17	0	40	6.09	533	0x4c54ed98e8e379f6f927d3f8117118c3551571f11c3b2fbb1482015517c304fb
 2026-12-06T07:20:18Z	4	140	18	0	40	8.13	359	0x4c91320805ab4ab10f45d3b42d437473d0a30265353669b6a93a11e71855f846
+2026-12-06T17:01:22Z	4	140	17	0	40	9.68	602	0xfe69c9f74f2a36683b7491fce05be029f84921428997c201fe109314f5424838
